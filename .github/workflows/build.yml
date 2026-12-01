@@ -37,7 +37,7 @@ jobs:
             build_task: build
             publish_task: publish
           - platform: osx-arm64
-            os: macos-14
+            os: macos-latest
             build_task: build-arch
             publish_task: publish-arch
           - platform: win-64
@@ -84,7 +84,7 @@ jobs:
           - platform: linux-64
             os: ubuntu-latest
           - platform: osx-arm64
-            os: macos-14
+            os: macos-latest
           - platform: win-64
             os: windows-latest
     steps:
